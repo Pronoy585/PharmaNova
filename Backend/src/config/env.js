@@ -19,7 +19,7 @@ const env = {
 
   // Frontend URLs
   CLIENT_URL: [
-    ...(process.env.CLIENT_URL || 'http://localhost:5173,http://localhost:5174')
+    ...(process.env.CLIENT_URL || 'mongodb+srv://pronoypaul3585_db_user:yJX2TtXQl5HorZBY@cluster0.ia7r4om.mongodb.net/')
       .split(',')
       .map(s => s.trim())
       .filter(Boolean),
